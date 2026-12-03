@@ -8,7 +8,7 @@ LINK TO THE VIDEOS:
       PART 2 : https://www.youtube.com/watch?v=8k-kK3tsJFY
 
 
-PRE-REQUISITES:
+**PRE-REQUISITES:**
             1. ANY DEVELOPMENT LANGUAGE: JAVA, JAVASCRIPT, PHP, GO-LANG, C++
             2. ANY DATABASE: MongoDB, SQL, Postgres, sqlite
 
